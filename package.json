@@ -1,0 +1,30 @@
+{
+	"name": "@osmoramails/plugin-email-ses",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./mail": "./src/mail.ts"
+	},
+	"osmoramails": {
+		"id": "email-ses",
+		"name": "Amazon SES",
+		"description": "Send and receive mail through Amazon SES.",
+		"kind": "provider",
+		"legacy": true,
+		"requires": {},
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"uses": {
+			"app-email": "^1.0.0"
+		},
+		"sends": true,
+		"repository": "Osmora-Capital/plugin-email-ses"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*",
+		"zod": "^4.6.7"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
